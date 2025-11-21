@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Корзина</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        background: #f3f3f3;
+        margin: 0;
+        padding: 20px;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        padding: 10px 0;
+        margin-bottom: 20px;
+      }
+
+      header h2 {
+        margin: 0;
+      }
+
+      a {
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+      }
+
+      #products,
+      #cartList {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+        gap: 20px;
+      }
+
+      .card {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+        text-align: center;
+      }
+
+      .card:hover {
+        transform: scale(1.04);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+      }
+
+      .card img {
+        width: 100%;
+        border-radius: 10px;
+        margin-bottom: 10px;
+      }
+
+      .card h3 {
+        margin: 10px 0;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        background: #4a90e2;
+        border: none;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 15px;
+        transition: background 0.2s ease, transform 0.2s ease;
+      }
+
+      button:hover {
+        background: #3a7ac9;
+        transform: scale(1.03);
+      }
+
+      button.remove {
+        background: #d9534f;
+      }
+
+      button.remove:hover {
+        background: #c0392b;
+      }
+
+      #cartInfo {
+        background: white;
+        padding: 15px;
+        border-radius: 10px;
+        width: 250px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      #buyBtn {
+        width: 250px;
+        background: #2ecc71;
+        font-size: 18px;
+      }
+
+      #buyBtn:hover {
+        background: #27ae60;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h2>Лого</h2>
+      <a href="index.html">Главная</a>
+      <a href="cart.html">Корзина</a>
+    </header>
+
+    <h1>Корзина</h1>
+
+    <div id="cartList"></div>
+
+    <div id="cartInfo" style="font-size: 18px; margin-top: 20px"></div>
+
+    <button id="buyBtn" style="margin-top: 20px">Купить</button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
